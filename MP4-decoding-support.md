@@ -15,6 +15,17 @@ Integrating the libisomedia workspace as explained below eliminates the dependen
 - [git](https://git-scm.com/)
 
 # Build Procedure
+The build procedure explained below is for Windows MSVS build using cmake.
+
+- libisomedia clone and build commands
+``` sh
+git clone https://github.com/MPEGGroup/isobmff.git
+cd isobmff
+mkdir build && cd build
+cmake libisomediafile  -G "Visual Studio 15 2017" ..
+make
+``` 
+
 - libxaac build procedure - check out [mp4_support](https://github.com/ittiam-systems/libxaac/tree/mp4_support/) branch on cloned workspace
 
 ```
@@ -27,25 +38,17 @@ $ cd bin
 $ cmake -G "Visual Studio 15 2017" ..
 ```
 
-- libisomedia clone and build commands
-``` sh
-git clone https://github.com/MPEGGroup/isobmff.git
-cd isobmff
-mkdir build && cd build
-cmake libisomediafile  -G "Visual Studio 15 2017" ..
-make
-``` 
 # Notes on the ISO BMFF reference software implementation
 
-The reference software implementation skips the start frames that fall under the "starOffset" bracket.
+The reference software implementation skips the start frames that fall under the "startOffset" bracket.
 Example: 
-  - startOffsetSampes = 1676 framesize = 768
+  - startOffsetSamples = 1676 framesize = 768
   - Reference parser workspace skips 2 (`floor(1676 / 768)`) frames
   - Residual samples(140) skipping has to be taken care at test application level.
   - Since the initial states differ for decoding using raw meta format and .mp4 format, bit-exactness issue is expected at the start or through out the decoded file 
 
 # Known Build issues
-The MSVS workspace workspace may have build failure issues. The following settings changes can help overcome these build failures.
+The MSVS workspace may have build failure issues. The following settings changes can help overcome these build failures.
 - Changing the warning level to 3 from 4
 - Set the "Treat warnings as errors" flag to "No"
 
