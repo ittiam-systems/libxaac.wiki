@@ -15,7 +15,8 @@ Integrating the libisomedia workspace as explained below eliminates the dependen
 - [git](https://git-scm.com/)
 
 # Build Procedure
-- libxaac build procedure
+- libxaac build procedure - check out [mp4_support](https://github.com/ittiam-systems/libxaac/tree/mp4_support/) branch on cloned workspace
+
 ```
 Go to the root directory(libxaac/) of the Ex-HEAAC Decoder.
 Create a new folder in the project root directory and move to the newly created folder.
@@ -26,7 +27,7 @@ $ cd bin
 $ cmake -G "Visual Studio 15 2017" ..
 ```
 
-- libisomedia cloning and build
+- libisomedia clone and build commands
 ``` sh
 git clone https://github.com/MPEGGroup/isobmff.git
 cd isobmff
