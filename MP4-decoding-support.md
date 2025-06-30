@@ -35,7 +35,7 @@ Create a new folder in the project root directory and move to the newly created 
 $ cd <path to libxaac>
 $ mkdir bin
 $ cd bin
-$ cmake -G "Visual Studio 15 2017" ..
+$ cmake -G "Visual Studio 15 2017" -DSUPPORT_MP4=1 ..
 ```
 
 # Notes on the ISO BMFF reference software implementation
