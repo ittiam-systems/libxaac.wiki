@@ -55,9 +55,18 @@ The MSVS workspace may have build failure issues. The following settings changes
 # Running the decoder
 Syntax for running the decoder with MP4 support
 ```
-<decoder executable name> -ifile:<input_file> -ofile:<output_file>
+<decoder executable name> -ifile:<input_file_in_mp4_extension> -ofile:<output_file>
 ```
 Example command
 ```
 xaacdec.exe -ifile:input.mp4 -ofile:output.wav
+```
+
+Syntax for running the decoder with audio elementary stream as input
+```
+<decoder executable name> -ifile:<input_file> -imeta:<input_meta_file> -ofile:<output_file> -mp4:1
+```
+Example command
+```
+xaacdec.exe -ifile:input.es -imeta:input.txt -ofile:output.wav -mp4:1
 ```
