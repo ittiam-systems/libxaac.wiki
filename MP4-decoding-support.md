@@ -64,9 +64,9 @@ xaacdec.exe -ifile:input.mp4 -ofile:output.wav
 
 Syntax for running the decoder with audio elementary stream as input format
 ```
-<decoder executable name> -ifile:<input_file> -imeta:<input_meta_file> -ofile:<output_file> -mp4:1
+<decoder executable name> -ifile:<input_file> -imeta:<input_meta_file> -ofile:<output_file>
 ```
 Example command
 ```
-xaacdec.exe -ifile:input.es -imeta:input.txt -ofile:output.wav -mp4:1
+xaacdec.exe -ifile:input.es -imeta:input.txt -ofile:output.wav
 ```
