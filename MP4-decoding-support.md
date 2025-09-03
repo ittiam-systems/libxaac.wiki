@@ -1,5 +1,5 @@
 # Introduction
-The libxaac workspace in the current form does not have support for decoding .mp4 files. It takes the audio elementary stream(es) data extracted from .mp4 using a special utility. The es audio data extracted from the .mp4 is usually passed to the decoder using the `-ifile:` option and the meta information is passed using `-imeta:` option. The meta information consists of the following details 
+The libxaac workspace in the current form does not have support for decoding .mp4 files. It takes the audio elementary stream(ES) data extracted from .mp4 using a special utility. The ES audio data extracted from the .mp4 is usually passed to the decoder using the `-ifile:` option and the meta information is passed using `-imeta:` option. The meta information consists of the following details 
 * Length of Audio Specific Configuration bytes / header bytes
 * Start play out offset expressed as number of audio samples.
 * Media scale information.
